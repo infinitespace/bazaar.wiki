@@ -15,6 +15,7 @@ You must manually create the outdir before launching it.
 
 (It would be nice if this was automatic.)
 
+
 ### 2. use view to create search interface
  
 ```
@@ -29,3 +30,4 @@ rsync -av raiders4.stanford.edu:/lfs/local/0/netj/bazaar/view/data .
 ./2-create-index.sh
 (. env.sh && cd util && ./refresh-documents.py )
 ```
+Then you should see docs showing up in http://localhost:3000/
